@@ -1,0 +1,148 @@
+/* ============================================
+   SIGMA-Green — Modern Dark Style (Zaro-inspired)
+   File: css/style.css
+   ============================================ */
+
+:root {
+  --bg-base: #090b0a;
+  --bg-surface: #111513;
+  --bg-surface-hover: #171d1a;
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-accent: rgba(16, 185, 129, 0.45);
+  --text-primary: #f4f7f5;
+  --text-secondary: #94a39c;
+  --accent-green: #10b981;
+  --accent-mint: #34d399;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  letter-spacing: -0.01em;
+  overflow-x: hidden;
+}
+
+/* Ambient Radial Glow di bagian atas halaman */
+.hero-glow {
+  position: relative;
+}
+.hero-glow::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 720px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.16) 0%, rgba(9, 11, 10, 0) 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Navbar Glassmorphism */
+.navbar-dark {
+  background: rgba(9, 11, 10, 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Bento / Surface Card */
+.card-dark {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 1.25rem;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+.card-dark:hover {
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+/* Heading Tight Tracking */
+.heading-editorial {
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+/* Input & Select Dark */
+.input-dark {
+  background-color: #0d100f;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  border-radius: 0.75rem;
+  transition: all 0.2s ease;
+}
+.input-dark::placeholder {
+  color: #5b6962;
+}
+.input-dark:focus {
+  outline: none;
+  border-color: var(--accent-green);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+.input-dark option {
+  background-color: #111513;
+  color: #f4f7f5;
+}
+
+/* Tombol Radio Pilihan Kuesioner */
+.option-label {
+  background-color: #0d100f;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+.option-label:hover {
+  border-color: rgba(16, 185, 129, 0.45);
+  color: var(--text-primary);
+}
+.option-radio:checked + .option-label {
+  border-color: var(--accent-green);
+  background-color: rgba(16, 185, 129, 0.14);
+  color: var(--accent-mint);
+  font-weight: 700;
+  box-shadow: 0 0 16px rgba(16, 185, 129, 0.14);
+}
+
+/* Primary Pill Button */
+.btn-primary-glow {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #04130d;
+  font-weight: 800;
+  border-radius: 9999px;
+  box-shadow: 0 0 24px rgba(16, 185, 129, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-primary-glow:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 32px rgba(16, 185, 129, 0.42);
+}
+
+/* Checklist Completed */
+.task-done {
+  text-decoration: line-through;
+  color: #52615a;
+}
+
+/* Print Mode: Otomatis kembali ke tema terang agar hemat tinta saat cetak PDF */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .card-dark,
+  #audit-result-section {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+  }
+  #res-biz-name,
+  #res-tier-title,
+  h3 {
+    color: #0f172a !important;
+  }
+}

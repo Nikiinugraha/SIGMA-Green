@@ -56,11 +56,32 @@ main {
   padding: 16px;
 }
 header {
+  position: sticky;
+  top: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
+}
+
+header, header img, header nav a, header .btn{
+transition: all 0.7 ease;
+}
+header.mengecil{
+  padding-block: 6px;
+}
+header.mengecil img{
+  width: 44px;
+}
+header.mengecil nav a{
+  padding-block: 2px;
+  font-size:14px;
+}
+
+header .mengecil .btn{
+  padding: 4px 12px;
+  font-size: 13px;
 }
 nav {
   display: flex;
@@ -83,6 +104,16 @@ section {
   margin: 48px 0;
   scroll-margin-top: 16px;
 }
+header img{
+  width: 6%;
+}
+
+.boxLogo{
+  border: 2px solid #17120e;
+  border-radius: 12px;
+  background: #F6FCDF; 
+  box-shadow: 4px 4px 0 #17120e;
+}
 .box,
 .btn {
   border: 2px solid #17120e;
@@ -90,6 +121,10 @@ section {
   background: #fff;
   box-shadow: 4px 4px 0 #17120e;
 }
+
+.hero  span.btnG{
+  margin-bottom: 20px;
+} 
 .boxG,
 .btnG {
   border: 2px solid #17120e;
@@ -113,6 +148,7 @@ section {
   text-decoration: none;
   border-radius: 8px;
   cursor: pointer;
+  margin: 0 5px;
 }
 .btn:active {
   transform: translate(3px, 3px);

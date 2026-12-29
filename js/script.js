@@ -17,6 +17,42 @@ window.addEventListener("scroll", () => {
   else if(window.scrollY < 10) header.classList.remove("mengecil");
 });
 
+const menuBtn = document.querySelector(".hamburger");
+const menuNav = document.querySelector("#menu");
+
+if (menuBtn && menuNav) {
+  const setMenuOpen = (open) => {
+    menuNav.classList.toggle("terbuka", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.setAttribute("aria-label", open ? "Tutup Menu" : "Buka Menu");
+  };
+
+  menuBtn.addEventListener("click", () => {
+    setMenuOpen(!menuNav.classList.contains("terbuka"));
+  });
+
+  menuNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => setMenuOpen(false));
+  });
+
+  document.addEventListener("click", (e) => {
+    if (menuNav.classList.contains("terbuka") && !header.contains(e.target)) {
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && menuNav.classList.contains("terbuka")) {
+      setMenuOpen(false);
+    }
+  });
+
+  const desktopMq = window.matchMedia("(min-width: 861px)");
+  desktopMq.addEventListener("change", (e) => {
+    if (e.matches) setMenuOpen(false);
+  });
+}
+
 
 // 3 pertanyaan per pilar, urut sesuai pillars
 const Q = [

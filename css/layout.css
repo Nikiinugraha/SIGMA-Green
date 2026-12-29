@@ -1,0 +1,511 @@
+/* Header & Navigation */
+header {
+  z-index: 999999;
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: nowrap;
+}
+
+header,
+header .boxLogo,
+header nav a,
+header .btn,
+header .hamburger,
+header .hamburger img {
+  transition: all 0.3s ease;
+}
+
+header.mengecil {
+  padding-block: 6px;
+}
+
+header.mengecil .boxLogo {
+  width: 44px;
+}
+
+header.mengecil nav a {
+  padding-block: 2px;
+  font-size: 14px;
+}
+
+header.mengecil .btn {
+  padding: 5px 12px;
+  font-size: 13px;
+}
+
+header .btn {
+  margin: 0;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 6px !important;
+  margin-bottom: 0 !important;
+  align-self: center;
+}
+
+header nav {
+  flex-wrap: nowrap;
+}
+
+nav a {
+  padding: 4px 12px;
+  border-radius: 6px;
+  color: inherit;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+header nav a {
+  white-space: nowrap;
+}
+
+nav a:hover {
+  background: #b5ea5c;
+}
+
+header .boxLogo {
+  display: block;
+  width: 60px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.hamburger {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  color: #17120e;
+  background: #fff;
+  border: 2px solid #17120e;
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 #17120e;
+  cursor: pointer;
+}
+
+.hamburger img {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.hamburger:active {
+  transform: translate(3px, 3px);
+  box-shadow: none;
+}
+
+/* Hero & Landing Sections */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  background: #87a23d;
+  border-radius: 14px;
+  padding: 40px;
+  margin-top: 0;
+}
+
+.hero p {
+  color: #fff;
+}
+
+.hero img {
+  width: 36%;
+}
+
+.heroH {
+  margin: 0 0 12px;
+}
+
+.hero span.btnG {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 20px;
+  font-size: clamp(13px, 3vw, 15px);
+}
+
+.hero span.btnG svg {
+  flex-shrink: 0;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.hero-actions .btnUji,
+.hero-actions .btnLatar {
+  margin: 0;
+  text-align: center;
+}
+
+li::marker {
+  font: 700 2rem "Bricolage Grotesque";
+}
+
+li {
+  list-style: none;
+}
+
+.metodeSteps li {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.metodeSteps svg {
+  flex-shrink: 0;
+}
+
+.steps {
+  align-items: end;
+}
+
+.steps article:nth-child(2) {
+  min-height: 230px;
+}
+
+.steps article:nth-child(3) {
+  min-height: 270px;
+}
+
+.steps article:first-child {
+  min-height: 190px;
+}
+
+.quote {
+  background: #b5ea5c;
+  border-left: 4px solid #17120e;
+  padding: 16px;
+  border-radius: 0 12px 12px 0;
+}
+
+.latarP {
+  margin: 0;
+}
+
+.latarH {
+  margin: 0;
+}
+
+.latarGrid {
+  display: grid;
+  gap: 100px;
+}
+
+.latarItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.latarItem svg {
+  flex-shrink: 0;
+  width: 90px;
+  height: auto;
+}
+
+.rumusP {
+  border: 2px solid #B3E95B;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.rumusH {
+  color: #B3E95B;
+}
+
+.metodeP {
+  max-width: 560px;
+  margin-right: 0;
+}
+
+.tingkatMid {
+  text-align: center;
+}
+
+.tingkatMidSmall {
+  text-align: center;
+  font-size: 13px;
+  margin: 5px 0 0 0;
+  color: #2E9E5B;
+  font-weight: bold;
+}
+
+.medal {
+  text-align: center;
+  font-size: 30px;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td,
+th {
+  padding: 6px;
+  border-bottom: 1px solid #999;
+  text-align: left;
+}
+
+td b {
+  background: #b5ea5c;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  background: #14110f;
+  color: #fbf7f0;
+  padding: 48px clamp(16px, 3.9vw, 56px) 54px;
+}
+
+footer h3 {
+  color: #d5f36b;
+  font-size: 31px;
+  line-height: 34px;
+}
+
+footer p {
+  margin: 12.5px 0 0;
+  font-size: 19.85px;
+  line-height: 26px;
+}
+
+footer nav {
+  gap: 8px 24px;
+  margin-top: 12px;
+  padding: 0 !important;
+  font-size: 20px;
+  line-height: 26px;
+}
+
+footer nav a {
+  padding: 0;
+  font-weight: 400;
+  color: #bff0d0;
+}
+
+footer nav a:hover {
+  background: none;
+  text-decoration: underline;
+}
+
+footer small {
+  display: block;
+  margin-top: 10.5px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+/* Responsive */
+@media (max-width: 860px) {
+  header {
+    padding: 10px 16px;
+    gap: 10px;
+  }
+
+  header .boxLogo {
+    width: 52px;
+  }
+
+  header .btn {
+    margin-left: auto;
+    padding: 7px 14px;
+    font-size: 14px;
+  }
+
+  header.mengecil .boxLogo {
+    width: 40px;
+  }
+
+  header.mengecil .btn {
+    padding: 5px 12px;
+    font-size: 13px;
+  }
+
+  header.mengecil .hamburger {
+    width: 36px;
+    height: 36px;
+  }
+
+  header.mengecil .hamburger img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .hamburger {
+    display: inline-flex;
+  }
+
+  header nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 16px;
+    right: 16px;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  header nav.terbuka {
+    display: flex;
+  }
+
+  header nav a {
+    padding: 10px 12px;
+    text-align: center;
+  }
+
+  header.mengecil nav a {
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+
+  section {
+    scroll-margin-top: 84px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding: 32px;
+    gap: 24px;
+  }
+
+  .latarGrid {
+    gap: 48px;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 24px;
+  }
+
+  .hero img {
+    width: 100%;
+    max-width: 420px;
+    margin-inline: auto;
+  }
+
+  .latarGrid {
+    gap: 32px;
+  }
+
+  .steps article {
+    min-height: 0 !important;
+  }
+
+  .hero-actions {
+    gap: 12px;
+  }
+
+  footer {
+    padding: 36px 16px 40px;
+  }
+
+  footer h3 {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  footer p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  footer nav {
+    font-size: 16px;
+    gap: 8px 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero {
+    padding: 20px 16px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btnUji,
+  .hero-actions .btnLatar {
+    width: 100%;
+  }
+
+  .latarItem svg {
+    width: 64px;
+  }
+
+  .metodeSteps li {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .metodeSteps svg {
+    width: 64px;
+    height: auto;
+  }
+
+  .rumusP {
+    padding: 14px;
+    font-size: 15px;
+  }
+
+  td,
+  th {
+    padding: 6px 4px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 420px) {
+  header {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  header .boxLogo {
+    width: 44px;
+  }
+
+  header .btn {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .hamburger {
+    width: 38px;
+    height: 38px;
+  }
+
+  header nav {
+    left: 12px;
+    right: 12px;
+  }
+}

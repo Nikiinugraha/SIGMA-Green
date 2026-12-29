@@ -8,18 +8,22 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/audit.css" />
+  <link rel="stylesheet" href="css/report.css" />
   <link rel="icon" type="image/png" href="img/logoWhite.jpeg" />
 </head>
 
 <body>
   <header>
     <img src="img/logo.png" alt="SIGMA Green" width="100" class="boxLogo" />
-    <nav class="boxG">
+    <nav class="boxG" id="menu">
       <a href="#latar">Latar Belakang</a><a href="#metode">Metode DSS</a><a href="#audit">Mulai Audit</a><a
         href="#tingkat">Tingkatan Skor</a>
     </nav>
     <a class="btn lime" href="#audit">Uji Kesiapan</a>
+    <button type="button" class="hamburger" aria-label="Buka Menu" aria-controls="menu" aria-expanded="false"><img src="img/menu.svg" alt=""></button>
   </header>
   <main>
     <section class="hero">
@@ -37,8 +41,10 @@
           Anda mendapat skor kesiapan, tingkat sertifikasi, dan daftar
           perbaikan yang bisa langsung dikerjakan.
         </p>
-        <a class="btnG" href="#audit">Uji Kesiapan</a>
-        <a class="btn dark" href="#latar">Baca Latar Belakang</a>
+        <div class="hero-actions">
+          <a class="btnG btnUji" href="#audit">Uji Kesiapan</a>
+          <a class="btn dark btnLatar" href="#latar">Baca Latar Belakang</a>
+        </div>
       </div>
       <img src="img/hero.png" alt="Contoh laporan SIGMA Green" />
     </section>
@@ -173,7 +179,7 @@
       <div>
         <h3>Tantangan yang ingin dijawab</h3>
         <hr />
-        <div style="display: flex; align-items: flex-start; gap: 1rem">
+        <div class="latarItem">
           <svg width="120" height="70" viewBox="0 0 90 70" fill="none" xmlns="http://www.w3.org/2000/svg">
             <g filter="url(#filter0_d_1_694)">
               <rect width="85" height="65" rx="10" fill="#D9D9D9" shape-rendering="crispEdges" />
@@ -206,7 +212,7 @@
           </div>
         </div>
         <hr />
-        <div style="display: flex; align-items: flex-start; gap: 1rem">
+        <div class="latarItem">
           <svg width="90" height="71" viewBox="0 0 90 71" fill="none" xmlns="http://www.w3.org/2000/svg">
             <g filter="url(#filter0_d_1_701)">
               <rect width="85" height="65" rx="10" fill="#E6E241" shape-rendering="crispEdges" />
@@ -239,7 +245,7 @@
           </div>
         </div>
         <hr />
-        <div style="display: flex; align-items: flex-start; gap: 1rem">
+        <div class="latarItem">
           <svg width="120" height="71" viewBox="0 0 90 71" fill="none" xmlns="http://www.w3.org/2000/svg">
             <g filter="url(#filter0_d_1_708)">
               <rect width="85" height="65" rx="10" fill="#F6FCDF" shape-rendering="crispEdges" />
@@ -280,7 +286,8 @@
         jawaban bernilai 0 sampai 2, lalu bobot sektor menentukan seberapa
         besar pengaruhnya.
       </p>
-      <ol class="grid four">
+      <ol class="grid four metodeSteps">
+        <li>
         <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g filter="url(#filter0_d_1_601)">
             <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
@@ -303,6 +310,12 @@
             </filter>
           </defs>
         </svg>
+          <div>
+          <b>Pilih sektor usaha</b><br />Sistem memuat 12 pertanyaan dan bobot
+          yang cocok untuk sektor Anda.
+          </div>
+        </li>
+        <li>
         <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g filter="url(#filter0_d_1_607)">
             <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
@@ -325,6 +338,12 @@
             </filter>
           </defs>
         </svg>
+          <div>
+          <b>Jawab 12 indikator</b><br />Nilai tiap indikator: 0 belum
+          diterapkan, 1 sebagian, 2 sudah konsisten.
+          </div>
+        </li>
+        <li>
         <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g filter="url(#filter0_d_1_613)">
             <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
@@ -347,6 +366,12 @@
             </filter>
           </defs>
         </svg>
+          <div>
+          <b>Hitung skor terbobot</b><br />Skor tiap pilar dikalikan bobot
+          sektor, lalu dibandingkan dengan skor maksimalnya.
+          </div>
+        </li>
+        <li>
         <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g filter="url(#filter0_d_1_619)">
             <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
@@ -369,23 +394,10 @@
             </filter>
           </defs>
         </svg>
-
-        <li>
-          <b>Pilih sektor usaha</b><br />Sistem memuat 12 pertanyaan dan bobot
-          yang cocok untuk sektor Anda.
-        </li>
-
-        <li>
-          <b>Jawab 12 indikator</b><br />Nilai tiap indikator: 0 belum
-          diterapkan, 1 sebagian, 2 sudah konsisten.
-        </li>
-        <li>
-          <b>Hitung skor terbobot</b><br />Skor tiap pilar dikalikan bobot
-          sektor, lalu dibandingkan dengan skor maksimalnya.
-        </li>
-        <li>
+          <div>
           <b>Terima rekomendasi</b><br />Hasil masuk ke tingkat Bronze,
           Silver, atau Gold, disertai checklist perbaikan.
+          </div>
         </li>
       </ol>
       <div class="grid two">

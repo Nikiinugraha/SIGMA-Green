@@ -100,49 +100,49 @@ window.addEventListener("scroll", updateActiveNav, { passive: true });
 window.addEventListener("load", updateActiveNav);
 
 
-// 3 pertanyaan per pilar, urut sesuai pillars
+// 3 pertanyaan per pilar, urut sesuai pillars (disesuaikan dengan draft/pertanyaan green sigmaboy.docx)
 const Q = [
   [
-    "Kamar bebas botol plastik sekali pakai dan amenities saset?",
-    "Sampah dipilah dan disalurkan ke bank sampah lokal?",
-    "Sampah kebun dan sisa dapur diolah menjadi kompos?",
-    "Ada program pakai ulang handuk dan seprai atas persetujuan tamu?",
-    "Memakai lampu LED, pemanas air surya, atau saklar key-card?",
-    "Air bekas mandi disaring untuk taman, atau keran memakai aerator?",
-    "Minimal 70% staf direkrut dari warga sekitar?",
-    "Bangunan dan dekorasi memakai karya perajin dan material lokal?",
-    "Tamu diberi panduan etika budaya dan aturan kawasan suci?",
-    "Sabun, deterjen, dan pembersih bersifat biodegradable?",
-    "Taman merawat tanaman endemik tanpa pestisida kimia?",
-    "Hanya merekomendasikan tur yang bebas eksploitasi satwa?",
+    "Apakah fasilitas kamar dan area tamu sudah mengganti botol air minum plastik sekali pakai dengan dispenser/galon isi ulang atau botol kaca/ulang pakai?",
+    "Apakah perlengkapan mandi (amenities) sekali pakai dalam kemasan sachet kecil telah diganti dengan dispenser isi ulang atau alternatif ramah lingkungan?",
+    "Apakah tersedia pemilahan sampah (organik, anorganik/daur ulang, dan B3) di area operasional dan kamar/publik serta dikelola sesuai alurnya?",
+    "Apakah pencahayaan di kamar, koridor, dan area umum sudah menggunakan lampu LED hemat energi atau sensor/pengatur waktu?",
+    "Apakah sudah diterapkan program penggunaan ulang handuk dan seprai (towel/linen reuse) atas persetujuan tamu serta pengaturan suhu AC/ventilasi yang efisien?",
+    "Apakah keran, shower, dan flush toilet menggunakan fitur hemat air (seperti aerator atau dual-flush), serta air bekas pakai/limbah cair (greywater) dikelola secara aman?",
+    "Apakah sebagian besar staf operasional (resepsionis, housekeeping, keamanan, kebun/perawatan) direkrut dari warga lokal sekitar?",
+    "Apakah desain bangunan, furnitur, dekorasi, atau produk suvenir/fasilitas memanfaatkan karya pengrajin lokal serta bahan yang berkelanjutan?",
+    "Apakah tersedia informasi atau panduan bagi tamu mengenai etika budaya setempat, adat istiadat, dan kawasan suci/sensitif?",
+    "Apakah produk pembersih, deterjen laundry, dan perawatan taman menggunakan bahan yang biodegradable serta aman bagi tanah dan badan air?",
+    "Apakah area taman atau lanskap mempertahankan tanaman lokal/endemik dan menghindari penggunaan pestisida kimia sintetis secara berlebihan?",
+    "Apakah penginapan memastikan tidak ada penjualan atau penggunaan produk yang berasal dari satwa liar dilindungi maupun praktik eksploitatif?",
   ],
   [
-    "Kemasan bawa pulang bebas styrofoam dan plastik sekali pakai?",
-    "Sisa makanan dicatat, dikurangi, dan dikompos?",
-    "Minyak jelantah dikumpulkan ke pengepul resmi?",
-    "Memakai lampu dan peralatan dapur hemat energi?",
-    "Keran hemat air dipasang dan kebocoran rutin dicek?",
-    "Ada perangkap lemak sebelum air limbah dibuang?",
-    "Sebagian besar bahan dibeli dari petani dan nelayan lokal?",
-    "Menu menampilkan masakan khas daerah?",
-    "Sebagian besar karyawan adalah warga sekitar?",
-    "Pembersih yang dipakai ramah lingkungan?",
-    "Tidak menyajikan bahan dari satwa atau tanaman dilindungi?",
-    "Area usaha bersih, hijau, dan bebas asap pembakaran sampah?",
+    "Apakah usaha sudah menerapkan langkah pencegahan sisa makanan (food waste), seperti penyesuaian porsi, manajemen stok (FIFO), atau pengolahan sisa bahan pangan?",
+    "Apakah kemasan bawa pulang (takeaway), sedotan, wadah, dan kantong belanja sudah mengurangi plastik sekali pakai dan beralih ke opsi guna ulang atau ramah lingkungan?",
+    "Apakah sampah dapur (sisa makanan/organik) dipisahkan dari sampah kemasan/anorganik dan diolah (misalnya komposting atau kerja sama pengelola sampah terpilah)?",
+    "Apakah peralatan masak, pendingin (kulkas/freezer), dan pencahayaan di dapur serta ruang makan dirawat rutin dan digunakan secara hemat energi?",
+    "Apakah pencucian bahan makanan dan peralatan makan menggunakan teknik/peralatan yang menghemat air serta dilengkapi penyaring lemak (grease trap) agar saluran air tidak tersumbat?",
+    "Apakah tersedia akses air minum layak konsumsi (seperti refill station atau gelas guna ulang) untuk mengurangi ketergantungan pada air kemasan sekali pakai?",
+    "Apakah bahan baku pangan (sayur, buah, rempah, hasil laut/ternak) banyak dipasok langsung dari petani, nelayan, atau produsen lokal di sekitar usaha?",
+    "Apakah menu atau penyajian mengangkat kuliner tradisional, resep khas daerah, atau cerita budaya lokal secara autentik dan menghargai hak/kearifan setempat?",
+    "Apakah tenaga kerja di bagian dapur, pelayanan, dan manajemen melibatkan warga lokal serta diberikan pelatihan keselamatan pangan dan praktik ramah lingkungan?",
+    "Apakah minyak jelantah dikumpulkan secara terpisah dan diserahkan kepada pihak pengolah resmi/bersertifikat (bukan dibuang ke saluran air atau tanah)?",
+    "Apakah sabun cuci piring dan pembersih permukaan dapur menggunakan formula yang ramah lingkungan dan mudah terurai?",
+    "Apakah pemilihan bahan baku laut atau komoditas pangan mempertimbangkan keberlanjutan sumber daya dan menghindari spesies terancam/dilindungi?",
   ],
   [
-    "Tersedia tempat sampah terpilah di titik ramai?",
-    "Pengunjung dibatasi membawa plastik sekali pakai?",
-    "Sampah kawasan diangkut atau diolah secara rutin?",
-    "Fasilitas memakai energi hemat atau terbarukan?",
-    "Penggunaan air toilet dan fasilitas dikendalikan?",
-    "Transportasi tur dirancang hemat bahan bakar (rombongan, rute efisien)?",
-    "Pemandu dan staf berasal dari warga lokal?",
-    "Ada bagi hasil atau kontribusi untuk desa adat?",
-    "Pengunjung diberi pengarahan etika adat?",
-    "Ada batas jumlah pengunjung sesuai daya dukung?",
-    "Aktivitas bebas dari memberi makan atau mengeksploitasi satwa?",
-    "Ada penanaman atau pemulihan habitat rutin?",
+    "Apakah tersedia tempat sampah terpilah di titik-titik strategis kawasan serta jadwal pengangkutan/pengelolaan sampah yang rutin agar tidak menumpuk?",
+    "Apakah pengelola memantau dan mengatur kapasitas kunjungan (carrying capacity) atau alur kunjungan agar tidak terjadi kepadatan berlebih di zona sensitif?",
+    "Apakah dilakukan edukasi/imbauan aktif kepada pengunjung untuk membawa kembali sampah (pack-in, pack-out) dan meminimalkan plastik sekali pakai di kawasan?",
+    "Apakah penerangan jalur, papan informasi, dan fasilitas umum di destinasi menggunakan sistem hemat energi (seperti LED atau tenaga surya bila memungkinkan)?",
+    "Apakah penyediaan air bersih dan fasilitas sanitasi (toilet umum, tempat cuci tangan) dikelola dengan baik, hemat air, dan tidak mencemari lingkungan sekitar?",
+    "Apakah jalur akses, parkir, dan infrastruktur wisata dirancang agar meminimalkan pembukaan lahan baru, erosi, dan kerusakan permukaan tanah?",
+    "Apakah masyarakat lokal dilibatkan secara aktif dalam pengelolaan, pemanduan wisata, keamanan, atau penyediaan jasa/UMKM di dalam atau sekitar destinasi?",
+    "Apakah nilai budaya, situs sejarah, tradisi, dan kearifan lokal dijaga kelestariannya serta diinformasikan kepada pengunjung dengan cara yang menghormati masyarakat setempat?",
+    "Apakah sebagian manfaat ekonomi dari aktivitas wisata memberi dampak nyata bagi kesejahteraan warga atau program sosial/lingkungan di komunitas sekitar?",
+    "Apakah flora, fauna, dan habitat alami (seperti hutan, pantai, terumbu karang, sungai, atau lahan basah) dilindungi melalui zonasi, batas jalur, atau aturan kunjungan yang jelas?",
+    "Apakah dilakukan pemantauan kondisi lingkungan secara berkala (misalnya kualitas air, kondisi vegetasi, satwa liar, atau titik rawan erosi/abrasi)?",
+    "Apakah terdapat larangan tegas terhadap perburuan, penangkapan satwa, pengambilan tanaman liar, serta gangguan kebisingan atau pakan sembarangan yang merusak satwa?",
   ],
 ];
 const tips = [
@@ -183,9 +183,30 @@ const icons = ["♻️", "💧", "🤝", "🌿"];
 const badges = { 1: "mint", 1.2: "yellow", 1.5: "peach" };
 const answers = ["Belum diterapkan", "Sebagian atau uji coba", "Sudah konsisten"];
 
+const reportPillars = [
+  [
+    "Pengelolaan Sampah & Bebas Plastik",
+    "Efisiensi Energi, Air & Laundry",
+    "Pemberdayaan Ekonomi & Budaya Lokal",
+    "Perlindungan Ekosistem & Produk Ramah Alam",
+  ],
+  [
+    "Pengelolaan Sampah, Sisa Makanan & Kemasan",
+    "Efisiensi Energi, Air & Operasional Dapur",
+    "Pemberdayaan Ekonomi & Budaya Lokal",
+    "Perlindungan Ekosistem & Produk Ramah Alam",
+  ],
+  [
+    "Pengelolaan Sampah & Daya Dukung Kawasan",
+    "Efisiensi Energi, Air & Infrastruktur Kawasan",
+    "Pemberdayaan Ekonomi & Budaya Lokal",
+    "Perlindungan Ekosistem & Konservasi",
+  ],
+];
+
 function quiz() {
   const s = +form.sektor.value;
-  $("#quiz").innerHTML = pillars
+  $("#quiz").innerHTML = reportPillars[s]
     .map((pillar, p) => {
       const w = weights[s][p];
       const questions = Q[s]
@@ -221,30 +242,20 @@ const sectorNames = [
   "Kuliner (Kafe / Restoran)",
   "Destinasi / Operator Tur",
 ];
-const reportPillars = [
-  [
-    "Pengelolaan Sampah & Bebas Plastik Kamar",
-    "Efisiensi Energi, Air & Laundry",
-    "Pemberdayaan Ekonomi & Budaya Lokal",
-    "Perlindungan Ekosistem & Produk Ramah Alam",
-  ],
-  pillars,
-  pillars,
-];
-// Saran per pertanyaan untuk Akomodasi
+// Saran per pertanyaan untuk Akomodasi (urut sesuai Q[0])
 const stayTips = [
-  "Ganti botol sekali pakai dengan dispenser isi ulang dan gunakan amenities dalam wadah yang bisa diisi kembali.",
-  "Siapkan tempat sampah terpilah di area dapur/housekeeping dan jadwalkan penjemputan rutin bersama pengelola sampah desa atau bank sampah.",
-  "Buat lubang biopori atau komposter aerob di sudut taman untuk mengolah daun kering dan sisa sayur dapur menjadi pupuk organik.",
-  "Sediakan kartu pilihan di kamar agar handuk dan seprai hanya diganti saat tamu memintanya.",
-  "Ganti seluruh lampu pijar kamar/taman ke LED dan pasang stiker pengingat mematikan AC saat tamu keluar kamar.",
-  "Pasang aerator pada keran dan shower, lalu cek kebocoran secara berkala.",
-  "Prioritaskan warga sekitar saat membuka lowongan dan sediakan pelatihan kerja dasar.",
-  "Gunakan produk tenun, anyaman bambu, atau kerajinan lokal sebagai elemen dekorasi kamar dan cantumkan profil pengrajinnya.",
-  "Buat panduan singkat etika budaya dan aturan kawasan suci di kamar dan meja resepsionis.",
-  "Beralih ke sabun, deterjen, dan pembersih berlabel biodegradable dengan kemasan isi ulang.",
-  "Ganti pestisida kimia dengan pestisida nabati (seperti ekstrak daun mimba/bawang putih) dan tanam flora lokal penyerap karbon.",
-  "Kurasi daftar mitra tur di meja resepsionis agar hanya menawarkan wisata budaya, trekking alam, dan konservasi yang bertanggung jawab.",
+  "Ganti botol air minum plastik sekali pakai di kamar dan area tamu dengan dispenser/galon isi ulang atau botol kaca guna ulang.",
+  "Ganti amenities kemasan sachet sekali pakai dengan dispenser isi ulang atau alternatif ramah lingkungan.",
+  "Sediakan tempat sampah terpilah (organik, anorganik/daur ulang, dan B3) di area operasional dan publik serta kelola sesuai alurnya.",
+  "Ganti pencahayaan kamar, koridor, dan area umum ke lampu LED hemat energi serta pertimbangkan sensor gerak atau pengatur waktu.",
+  "Sediakan kartu pilihan penggunaan ulang handuk/seprai untuk tamu dan atur suhu AC serta ventilasi secara efisien.",
+  "Pasang aerator atau dual-flush pada keran, shower, dan toilet, serta kelola air limbah cair (greywater) secara aman.",
+  "Prioritaskan warga lokal sekitar dalam rekrutmen staf operasional dan sediakan pelatihan kerja dasar.",
+  "Gunakan karya pengrajin lokal serta material berkelanjutan untuk desain bangunan, furnitur, dekorasi, dan suvenir.",
+  "Sediakan informasi atau panduan singkat bagi tamu mengenai etika budaya setempat, adat istiadat, dan kawasan suci/sensitif.",
+  "Beralih ke produk pembersih, deterjen laundry, dan perawatan taman berbahan biodegradable yang aman bagi tanah dan badan air.",
+  "Pertahankan tanaman lokal/endemik di area taman dan kurangi penggunaan pestisida kimia sintetis.",
+  "Pastikan penginapan tidak menjual atau memakai produk dari satwa liar dilindungi maupun mendukung praktik eksploitatif.",
 ];
 const levels = [
   {

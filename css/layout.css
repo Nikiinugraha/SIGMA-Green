@@ -67,7 +67,8 @@ header nav a {
   white-space: nowrap;
 }
 
-nav a:hover {
+nav a:hover,
+header nav a.active {
   background: #b5ea5c;
 }
 
@@ -152,6 +153,20 @@ header .boxLogo {
   margin: 0;
   text-align: center;
 }
+
+.pill-badge {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  background-color: #ffffff;
+  color: #14110f;
+  border: 2px solid #14110f;
+  border-radius: 9999px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
 
 li::marker {
   font: 700 2rem "Bricolage Grotesque";

@@ -353,3 +353,41 @@ window.addEventListener('DOMContentLoaded', () => {
     }
   }
 });
+
+// ============================================
+// Active Nav Link (CSS Native + Vanilla JS)
+// ============================================
+const navLinks = document.querySelectorAll('.nav-link');
+const sections = document.querySelectorAll('#tentang, #form-audit, #tier-info');
+
+function setActiveLink(id) {
+  navLinks.forEach(link => {
+    const isMatch = link.getAttribute('href') === `#${id}`;
+    link.classList.toggle('active', isMatch);
+  });
+}
+
+// 1. Langsung pindah saat diklik
+navLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    const targetId = link.getAttribute('href').replace('#', '');
+    setActiveLink(targetId);
+  });
+});
+
+// 2. Otomatis pindah saat user scroll / diam di section tertentu
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        setActiveLink(entry.target.id);
+      }
+    });
+  },
+  {
+    rootMargin: '-30% 0px -60% 0px',
+    threshold: 0
+  }
+);
+
+sections.forEach(section => observer.observe(section));

@@ -17,19 +17,23 @@
 
 <body>
   <header>
-    <img src="img/logo.png" alt="SIGMA Green" width="100" class="boxLogo" />
+    <img src="img/logo.webp" alt="SIGMA Green" width="100" class="boxLogo" />
     <nav class="boxG" id="menu">
-      <a href="#latar">Latar Belakang</a><a href="#metode">Metode DSS</a><a href="#audit">Mulai Audit</a><a
-        href="#tingkat">Tingkatan Skor</a>
+      <a href="#latar" class="nav-link active">Latar Belakang</a>
+      <a href="#metode" class="nav-link">Metode DSS</a>
+      <a href="#audit" class="nav-link">Mulai Audit</a>
+      <a href="#tingkat" class="nav-link">Tingkatan Skor</a>
     </nav>
     <a class="btn lime" href="#audit">Uji Kesiapan</a>
-    <button type="button" class="hamburger" aria-label="Buka Menu" aria-controls="menu" aria-expanded="false"><img src="img/menu.svg" alt=""></button>
+    <button type="button" class="hamburger" aria-label="Buka Menu" aria-controls="menu" aria-expanded="false"><img
+        src="img/menu.svg" alt=""></button>
   </header>
   <main>
     <section class="hero">
       <div>
-        <span class="btnG"><svg width="20" height="20" viewBox="0 0 33 25" fill="none"
-            xmlns="http://www.w3.org/2000/svg">
+        <span class="btnG">
+          <!-- Icon -->
+          <svg width="20" height="20" viewBox="0 0 33 25" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path
               d="M14.9111 2.71112H17.6222V5.42223H14.9111V2.71112ZM12.2 5.42223H14.9111V8.13335H12.2V5.42223ZM17.6222 5.42223H20.3333V8.13335H17.6222V5.42223ZM20.3333 8.13335H23.0444V10.8445H20.3333V8.13335ZM9.48888 8.13335H12.2V10.8445H9.48888V8.13335ZM9.48888 13.5556H12.2V16.2667H9.48888V13.5556ZM6.77776 16.2667H9.48888V18.9778H6.77776V16.2667ZM9.48888 18.9778H12.2V21.6889H9.48888V18.9778ZM6.77776 21.6889H9.48888V24.4H6.77776V21.6889ZM4.06665 24.4H28.4667V27.1111H4.06665V24.4ZM17.6222 10.8445H20.3333V13.5556H17.6222V10.8445ZM20.3333 13.5556H23.0444V16.2667H20.3333V13.5556ZM12.2 10.8445H14.9111V13.5556H12.2V10.8445ZM23.0444 16.2667H25.7556V18.9778H23.0444V16.2667ZM20.3333 18.9778H23.0444V21.6889H20.3333V18.9778ZM23.0444 21.6889H25.7556V24.4H23.0444V21.6889ZM14.9111 27.1111H17.6222V29.8223H14.9111V27.1111Z"
               fill="black" />
@@ -51,6 +55,7 @@
     <h2 class="heroH">Modul sektor yang tersedia</h2>
     <div class="grid three">
       <article class="box yellow">
+        <!-- Icon -->
         <svg width="83" height="59" viewBox="0 0 83 59" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g filter="url(#filter0_d_0_1)">
             <rect width="78" height="54" fill="white" shape-rendering="crispEdges" />
@@ -76,10 +81,9 @@
 
         <h3>Akomodasi</h3>
         <p>
-          Destinasi dan operator tur. Fokus pada daya dukung kawasan, satwa
-          liar, dan etika adat.
+          Hotel, homestay, dan vila. Fokus pada efisiensi energi, pengelolaan air, dan pengurangan plastik.
         </p>
-        <svg width="142" height="33" viewBox="0 0 142 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <span class="pill-badge">Energi &amp; air 1.5x</span>
           <rect x="1" y="1" width="140" height="31" rx="15.5" fill="white" />
           <rect x="1" y="1" width="140" height="31" rx="15.5" stroke="#14110F" stroke-width="2" />
           <path
@@ -116,7 +120,7 @@
           Kafe dan restoran. Fokus pada sisa makanan, minyak jelantah,
           kemasan, dan pangan lokal.
         </p>
-        <svg width="239" height="30" viewBox="0 0 239 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <span class="pill-badge">Sampah &amp; plastik 1.5x</span>
           <rect x="1" y="1" width="237" height="28" rx="14" fill="white" />
           <rect x="1" y="1" width="237" height="28" rx="14" stroke="#14110F" stroke-width="2" />
           <path
@@ -153,7 +157,7 @@
           Destinasi dan operator tur. Fokus pada daya dukung kawasan, satwa
           liar, dan etika adat.
         </p>
-        <svg width="171" height="30" viewBox="0 0 171 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <span class="pill-badge">Ekosistem berbobot 1.5x</span>
           <rect x="1" y="1" width="169" height="28" rx="14" fill="white" />
           <rect x="1" y="1" width="169" height="28" rx="14" stroke="#14110F" stroke-width="2" />
           <path
@@ -180,7 +184,7 @@
         <h3>Tantangan yang ingin dijawab</h3>
         <hr />
         <div class="latarItem">
-          <svg width="120" height="70" viewBox="0 0 90 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg width="90" height="70" viewBox="0 0 90 70" fill="none" xmlns="http://www.w3.org/2000/svg">
             <g filter="url(#filter0_d_1_694)">
               <rect width="85" height="65" rx="10" fill="#D9D9D9" shape-rendering="crispEdges" />
               <rect x="0.5" y="0.5" width="84" height="64" rx="9.5" stroke="black" shape-rendering="crispEdges" />
@@ -246,7 +250,7 @@
         </div>
         <hr />
         <div class="latarItem">
-          <svg width="120" height="71" viewBox="0 0 90 71" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg width="90" height="71" viewBox="0 0 90 71" fill="none" xmlns="http://www.w3.org/2000/svg">
             <g filter="url(#filter0_d_1_708)">
               <rect width="85" height="65" rx="10" fill="#F6FCDF" shape-rendering="crispEdges" />
               <rect x="0.5" y="0.5" width="84" height="64" rx="9.5" stroke="black" shape-rendering="crispEdges" />
@@ -288,115 +292,115 @@
       </p>
       <ol class="grid four metodeSteps">
         <li>
-        <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g filter="url(#filter0_d_1_601)">
-            <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
-            <rect x="0.5" y="0.5" width="93" height="93" rx="46.5" stroke="black" shape-rendering="crispEdges" />
-            <path
-              d="M46.096 58V41.808H43.056V39.216C44.016 39.216 44.816 39.0667 45.456 38.768C46.1173 38.4693 46.544 37.84 46.736 36.88H49.04V58H46.096Z"
-              fill="black" />
-          </g>
-          <defs>
-            <filter id="filter0_d_1_601" x="0" y="0" width="99" height="99" filterUnits="userSpaceOnUse"
-              color-interpolation-filters="sRGB">
-              <feFlood flood-opacity="0" result="BackgroundImageFix" />
-              <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
-                result="hardAlpha" />
-              <feOffset dx="5" dy="5" />
-              <feComposite in2="hardAlpha" operator="out" />
-              <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
-              <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_601" />
-              <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_601" result="shape" />
-            </filter>
-          </defs>
-        </svg>
+          <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g filter="url(#filter0_d_1_601)">
+              <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
+              <rect x="0.5" y="0.5" width="93" height="93" rx="46.5" stroke="black" shape-rendering="crispEdges" />
+              <path
+                d="M46.096 58V41.808H43.056V39.216C44.016 39.216 44.816 39.0667 45.456 38.768C46.1173 38.4693 46.544 37.84 46.736 36.88H49.04V58H46.096Z"
+                fill="black" />
+            </g>
+            <defs>
+              <filter id="filter0_d_1_601" x="0" y="0" width="99" height="99" filterUnits="userSpaceOnUse"
+                color-interpolation-filters="sRGB">
+                <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                  result="hardAlpha" />
+                <feOffset dx="5" dy="5" />
+                <feComposite in2="hardAlpha" operator="out" />
+                <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
+                <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_601" />
+                <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_601" result="shape" />
+              </filter>
+            </defs>
+          </svg>
           <div>
-          <b>Pilih sektor usaha</b><br />Sistem memuat 12 pertanyaan dan bobot
-          yang cocok untuk sektor Anda.
+            <b>Pilih sektor usaha</b><br />Sistem memuat 12 pertanyaan dan bobot
+            yang cocok untuk sektor Anda.
           </div>
         </li>
         <li>
-        <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g filter="url(#filter0_d_1_607)">
-            <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
-            <rect x="0.5" y="0.5" width="93" height="93" rx="46.5" stroke="black" shape-rendering="crispEdges" />
-            <path
-              d="M43.568 58V54.576L51.088 48.848C51.5573 48.464 52.0373 48.0587 52.528 47.632C53.0187 47.184 53.4667 46.6933 53.872 46.16C54.2987 45.6267 54.64 45.0613 54.896 44.464C55.1733 43.8667 55.312 43.2267 55.312 42.544C55.312 41.84 55.152 41.2213 54.832 40.688C54.512 40.1547 54.032 39.7493 53.392 39.472C52.7733 39.1733 51.9947 39.024 51.056 39.024C50.416 39.024 49.8187 39.1093 49.264 39.28C48.7093 39.4507 48.2293 39.7493 47.824 40.176C47.4187 40.6027 47.1093 41.168 46.896 41.872C46.704 42.576 46.608 43.4507 46.608 44.496L43.792 44.016C43.7493 42.48 43.9947 41.1467 44.528 40.016C45.0613 38.864 45.872 37.9787 46.96 37.36C48.0693 36.7413 49.456 36.432 51.12 36.432C52.5493 36.432 53.7973 36.6667 54.864 37.136C55.9307 37.6053 56.752 38.288 57.328 39.184C57.9253 40.0587 58.224 41.104 58.224 42.32C58.224 43.3227 58.0533 44.2507 57.712 45.104C57.3707 45.936 56.9333 46.704 56.4 47.408C55.8667 48.0907 55.28 48.7093 54.64 49.264C54.0213 49.7973 53.4133 50.2773 52.816 50.704L46.768 55.312V55.6L58.736 55.472V58H43.568Z"
-              fill="black" />
-          </g>
-          <defs>
-            <filter id="filter0_d_1_607" x="0" y="0" width="99" height="99" filterUnits="userSpaceOnUse"
-              color-interpolation-filters="sRGB">
-              <feFlood flood-opacity="0" result="BackgroundImageFix" />
-              <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
-                result="hardAlpha" />
-              <feOffset dx="5" dy="5" />
-              <feComposite in2="hardAlpha" operator="out" />
-              <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
-              <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_607" />
-              <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_607" result="shape" />
-            </filter>
-          </defs>
-        </svg>
+          <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g filter="url(#filter0_d_1_607)">
+              <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
+              <rect x="0.5" y="0.5" width="93" height="93" rx="46.5" stroke="black" shape-rendering="crispEdges" />
+              <path
+                d="M43.568 58V54.576L51.088 48.848C51.5573 48.464 52.0373 48.0587 52.528 47.632C53.0187 47.184 53.4667 46.6933 53.872 46.16C54.2987 45.6267 54.64 45.0613 54.896 44.464C55.1733 43.8667 55.312 43.2267 55.312 42.544C55.312 41.84 55.152 41.2213 54.832 40.688C54.512 40.1547 54.032 39.7493 53.392 39.472C52.7733 39.1733 51.9947 39.024 51.056 39.024C50.416 39.024 49.8187 39.1093 49.264 39.28C48.7093 39.4507 48.2293 39.7493 47.824 40.176C47.4187 40.6027 47.1093 41.168 46.896 41.872C46.704 42.576 46.608 43.4507 46.608 44.496L43.792 44.016C43.7493 42.48 43.9947 41.1467 44.528 40.016C45.0613 38.864 45.872 37.9787 46.96 37.36C48.0693 36.7413 49.456 36.432 51.12 36.432C52.5493 36.432 53.7973 36.6667 54.864 37.136C55.9307 37.6053 56.752 38.288 57.328 39.184C57.9253 40.0587 58.224 41.104 58.224 42.32C58.224 43.3227 58.0533 44.2507 57.712 45.104C57.3707 45.936 56.9333 46.704 56.4 47.408C55.8667 48.0907 55.28 48.7093 54.64 49.264C54.0213 49.7973 53.4133 50.2773 52.816 50.704L46.768 55.312V55.6L58.736 55.472V58H43.568Z"
+                fill="black" />
+            </g>
+            <defs>
+              <filter id="filter0_d_1_607" x="0" y="0" width="99" height="99" filterUnits="userSpaceOnUse"
+                color-interpolation-filters="sRGB">
+                <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                  result="hardAlpha" />
+                <feOffset dx="5" dy="5" />
+                <feComposite in2="hardAlpha" operator="out" />
+                <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
+                <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_607" />
+                <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_607" result="shape" />
+              </filter>
+            </defs>
+          </svg>
           <div>
-          <b>Jawab 12 indikator</b><br />Nilai tiap indikator: 0 belum
-          diterapkan, 1 sebagian, 2 sudah konsisten.
+            <b>Jawab 12 indikator</b><br />Nilai tiap indikator: 0 belum
+            diterapkan, 1 sebagian, 2 sudah konsisten.
           </div>
         </li>
         <li>
-        <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g filter="url(#filter0_d_1_613)">
-            <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
-            <rect x="0.5" y="0.5" width="93" height="93" rx="46.5" stroke="black" shape-rendering="crispEdges" />
-            <path
-              d="M50.832 58.448C49.5307 58.448 48.4 58.2987 47.44 58C46.5013 57.7227 45.712 57.3173 45.072 56.784C44.4533 56.2293 43.9733 55.5787 43.632 54.832C43.312 54.064 43.12 53.2213 43.056 52.304L45.776 51.504C45.8187 52.3787 45.9893 53.1147 46.288 53.712C46.608 54.288 47.0133 54.7467 47.504 55.088C47.9947 55.408 48.528 55.6427 49.104 55.792C49.7013 55.92 50.2773 55.984 50.832 55.984C51.8347 55.984 52.7307 55.856 53.52 55.6C54.3307 55.3227 54.9813 54.8853 55.472 54.288C55.9627 53.6907 56.208 52.9227 56.208 51.984C56.208 50.768 55.8453 49.8187 55.12 49.136C54.3947 48.4533 53.3813 47.9733 52.08 47.696C50.8 47.4187 49.2853 47.312 47.536 47.376V45.456L54.96 39.568V39.312L43.888 39.376V36.88H57.904V40.016L51.024 45.52V45.744C52.9653 45.744 54.5227 46.0107 55.696 46.544C56.8907 47.0773 57.7547 47.8133 58.288 48.752C58.8427 49.6907 59.12 50.7467 59.12 51.92C59.12 53.2427 58.8107 54.3947 58.192 55.376C57.5733 56.336 56.6453 57.0933 55.408 57.648C54.192 58.1813 52.6667 58.448 50.832 58.448Z"
-              fill="black" />
-          </g>
-          <defs>
-            <filter id="filter0_d_1_613" x="0" y="0" width="99" height="99" filterUnits="userSpaceOnUse"
-              color-interpolation-filters="sRGB">
-              <feFlood flood-opacity="0" result="BackgroundImageFix" />
-              <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
-                result="hardAlpha" />
-              <feOffset dx="5" dy="5" />
-              <feComposite in2="hardAlpha" operator="out" />
-              <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
-              <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_613" />
-              <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_613" result="shape" />
-            </filter>
-          </defs>
-        </svg>
+          <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g filter="url(#filter0_d_1_613)">
+              <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
+              <rect x="0.5" y="0.5" width="93" height="93" rx="46.5" stroke="black" shape-rendering="crispEdges" />
+              <path
+                d="M50.832 58.448C49.5307 58.448 48.4 58.2987 47.44 58C46.5013 57.7227 45.712 57.3173 45.072 56.784C44.4533 56.2293 43.9733 55.5787 43.632 54.832C43.312 54.064 43.12 53.2213 43.056 52.304L45.776 51.504C45.8187 52.3787 45.9893 53.1147 46.288 53.712C46.608 54.288 47.0133 54.7467 47.504 55.088C47.9947 55.408 48.528 55.6427 49.104 55.792C49.7013 55.92 50.2773 55.984 50.832 55.984C51.8347 55.984 52.7307 55.856 53.52 55.6C54.3307 55.3227 54.9813 54.8853 55.472 54.288C55.9627 53.6907 56.208 52.9227 56.208 51.984C56.208 50.768 55.8453 49.8187 55.12 49.136C54.3947 48.4533 53.3813 47.9733 52.08 47.696C50.8 47.4187 49.2853 47.312 47.536 47.376V45.456L54.96 39.568V39.312L43.888 39.376V36.88H57.904V40.016L51.024 45.52V45.744C52.9653 45.744 54.5227 46.0107 55.696 46.544C56.8907 47.0773 57.7547 47.8133 58.288 48.752C58.8427 49.6907 59.12 50.7467 59.12 51.92C59.12 53.2427 58.8107 54.3947 58.192 55.376C57.5733 56.336 56.6453 57.0933 55.408 57.648C54.192 58.1813 52.6667 58.448 50.832 58.448Z"
+                fill="black" />
+            </g>
+            <defs>
+              <filter id="filter0_d_1_613" x="0" y="0" width="99" height="99" filterUnits="userSpaceOnUse"
+                color-interpolation-filters="sRGB">
+                <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                  result="hardAlpha" />
+                <feOffset dx="5" dy="5" />
+                <feComposite in2="hardAlpha" operator="out" />
+                <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
+                <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_613" />
+                <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_613" result="shape" />
+              </filter>
+            </defs>
+          </svg>
           <div>
-          <b>Hitung skor terbobot</b><br />Skor tiap pilar dikalikan bobot
-          sektor, lalu dibandingkan dengan skor maksimalnya.
+            <b>Hitung skor terbobot</b><br />Skor tiap pilar dikalikan bobot
+            sektor, lalu dibandingkan dengan skor maksimalnya.
           </div>
         </li>
         <li>
-        <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g filter="url(#filter0_d_1_619)">
-            <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
-            <rect x="0.5" y="0.5" width="93" height="93" rx="46.5" stroke="black" shape-rendering="crispEdges" />
-            <path
-              d="M42.864 53.392V50.064C43.8667 49.0613 44.816 48.016 45.712 46.928C46.608 45.8187 47.44 44.6987 48.208 43.568C48.976 42.4373 49.6587 41.3067 50.256 40.176C50.8533 39.0453 51.3547 37.936 51.76 36.848H56.88V58H53.968V39.088H53.712C53.0293 40.688 52.2613 42.1813 51.408 43.568C50.5547 44.9333 49.648 46.2027 48.688 47.376C47.7493 48.528 46.7787 49.6053 45.776 50.608V50.896H59.536V53.392H42.864Z"
-              fill="black" />
-          </g>
-          <defs>
-            <filter id="filter0_d_1_619" x="0" y="0" width="99" height="99" filterUnits="userSpaceOnUse"
-              color-interpolation-filters="sRGB">
-              <feFlood flood-opacity="0" result="BackgroundImageFix" />
-              <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
-                result="hardAlpha" />
-              <feOffset dx="5" dy="5" />
-              <feComposite in2="hardAlpha" operator="out" />
-              <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
-              <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_619" />
-              <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_619" result="shape" />
-            </filter>
-          </defs>
-        </svg>
+          <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g filter="url(#filter0_d_1_619)">
+              <rect width="94" height="94" rx="47" fill="#B3E95B" shape-rendering="crispEdges" />
+              <rect x="0.5" y="0.5" width="93" height="93" rx="46.5" stroke="black" shape-rendering="crispEdges" />
+              <path
+                d="M42.864 53.392V50.064C43.8667 49.0613 44.816 48.016 45.712 46.928C46.608 45.8187 47.44 44.6987 48.208 43.568C48.976 42.4373 49.6587 41.3067 50.256 40.176C50.8533 39.0453 51.3547 37.936 51.76 36.848H56.88V58H53.968V39.088H53.712C53.0293 40.688 52.2613 42.1813 51.408 43.568C50.5547 44.9333 49.648 46.2027 48.688 47.376C47.7493 48.528 46.7787 49.6053 45.776 50.608V50.896H59.536V53.392H42.864Z"
+                fill="black" />
+            </g>
+            <defs>
+              <filter id="filter0_d_1_619" x="0" y="0" width="99" height="99" filterUnits="userSpaceOnUse"
+                color-interpolation-filters="sRGB">
+                <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                  result="hardAlpha" />
+                <feOffset dx="5" dy="5" />
+                <feComposite in2="hardAlpha" operator="out" />
+                <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
+                <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_619" />
+                <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_619" result="shape" />
+              </filter>
+            </defs>
+          </svg>
           <div>
-          <b>Terima rekomendasi</b><br />Hasil masuk ke tingkat Bronze,
-          Silver, atau Gold, disertai checklist perbaikan.
+            <b>Terima rekomendasi</b><br />Hasil masuk ke tingkat Bronze,
+            Silver, atau Gold, disertai checklist perbaikan.
           </div>
         </li>
       </ol>

@@ -53,6 +53,52 @@ if (menuBtn && menuNav) {
   });
 }
 
+// Highlight menu navigasi aktif saat diklik / scroll-spy
+const navLinks = [...document.querySelectorAll("#menu a")];
+const navSections = navLinks
+  .map((link) => document.querySelector(link.getAttribute("href")))
+  .filter(Boolean);
+
+function setActiveLink(id) {
+  navLinks.forEach((link) => {
+    const isActive = link.getAttribute("href") === `#${id}`;
+    link.classList.toggle("active", isActive);
+    if (isActive) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  });
+}
+
+function updateActiveNav() {
+  const probe = header.getBoundingClientRect().bottom + 40;
+  let current = "";
+
+  for (const sec of navSections) {
+    const rect = sec.getBoundingClientRect();
+    if (rect.top <= probe && rect.bottom > probe) {
+      current = sec.id;
+      break;
+    }
+  }
+
+  const atBottom =
+    window.innerHeight + window.scrollY >=
+    document.documentElement.scrollHeight - 20;
+  if (atBottom && navSections.length) {
+    current = navSections[navSections.length - 1].id;
+  }
+
+  setActiveLink(current);
+}
+
+navLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    setActiveLink(link.getAttribute("href").slice(1));
+  });
+});
+
+window.addEventListener("scroll", updateActiveNav, { passive: true });
+window.addEventListener("load", updateActiveNav);
+
 
 // 3 pertanyaan per pilar, urut sesuai pillars
 const Q = [
